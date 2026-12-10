@@ -31,8 +31,8 @@ I am TA-ing EE 350 - Continuous-Time Linear Systems. Here are the materials I've
 * [Recitation 12 - More of Fourier](https://drive.google.com/file/d/1aseE_D_WvIXHftYuMpVY3noP_hbMA-WN/view?usp=sharing)
 * [Recitation 13](https://drive.google.com/file/d/1rTYv_fKVW6q3llzchJ3lDYH_gwwhivxp/view?usp=sharing)
 * [Exam 3 Review Cheat Sheet & Distribution](https://drive.google.com/file/d/1VJeDhcczUG29MEQLi1vMFSNpmWeP0j-m/view?usp=sharing)
-* Recitation 14
-* Recitation 15
-* Exam 4 Review Cheat Sheet & Distribution
+* [Recitation 14](https://drive.google.com/file/d/1JiODNNwvEQplMfU6o7cP7t8sUbkq1eDd/view?usp=drive_link)
+* [Recitation 15](https://drive.google.com/file/d/1s_zNNr7Ye8Zi_HmdH1_0CWzj5irTNf5r/view?usp=drive_link)
+* [Exam 4 Review Cheat Sheet & Distribution](https://drive.google.com/file/d/13v8OHnilK7HJP1354DFJH9pEoJgy5vJM/view?usp=sharing)
 <br />
 <br />
