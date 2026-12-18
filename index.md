@@ -9,7 +9,7 @@ news:
   - when: "2026"
     text: "**Dr. Nirmal K Bose Dissertation Excellence Award**, Electrical Engineering Department, Penn State."
   - when: "Aug 2026"
-    text: "Preprint: [Hydrocephalic brain volume estimation from low-field MRI](/publications/) (EnSegNet-Cross), under review at the *Journal of Neural Engineering*."
+    text: "Preprint: [Hydrocephalic brain volume estimation from low-field MRI](/publications/) (EnSegNet-Cross), under review at *NeuroImage: Reports*."
   - when: "Fall 2026"
     text: "Teaching assistant for [EE 350, Continuous-Time Linear Systems](/ee350-continuous-time-linear-systems/), with Prof. Jeffrey Schiano."
   - when: "2026"
@@ -45,18 +45,12 @@ education:
       - "Specialization: Theoretical Statistics"
 
 cards:
-  - kicker: Publications
-    title: "GLAPAL-H"
-    text: "Global, local and parts aware learning for hydrocephalus infection diagnosis in low-field MRI."
-    image: /assets/img/publications/glapalh.png
+  - title: "All publications"
+    image: /assets/img/publications/glapalh-clean.png
     link: /publications/
-    cta: All publications
-  - kicker: Teaching
-    title: "srijitmath.com"
-    text: "A free place to solve maths by hand, get graded, and discuss with peers."
-    image: /assets/img/srijitmath.png
+  - title: "All teaching"
+    image: /assets/img/teaching/llm.png
     link: /teaching/
-    cta: All teaching
 
 awards:
   - when: "2026"

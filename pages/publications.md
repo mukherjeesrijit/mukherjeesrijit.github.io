@@ -15,7 +15,7 @@ papers:
     year: 2026
     kind: Preprint
     authors: S Mukherjee, K Templeton, SJ Schiff, V Monga
-    venue: medRxiv · August 2026 · under review at the Journal of Neural Engineering
+    venue: medRxiv · August 2026 · under review at NeuroImage: Reports
     about: >-
       EnSegNet-Cross measures brain and CSF volume in infants with hydrocephalus from low-field MRI alone. It learns from
       paired CT scans during training, with a 3D topological loss based on persistent homology that makes the CSF

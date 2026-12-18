@@ -63,10 +63,10 @@ layout: default
       {%- for c in page.cards %}
       <a class="card" href="{{ c.link | relative_url }}"{% if c.link contains '://' %} target="_blank" rel="noopener"{% endif %}>
         <img src="{{ c.image | relative_url }}" alt="" loading="lazy">
-        <span class="card-k">{{ c.kicker }}</span>
-        <b>{{ c.title }}</b>
-        <span class="card-d">{{ c.text }}</span>
-        <small>{{ c.cta }} →</small>
+        {%- if c.kicker %}<span class="card-k">{{ c.kicker }}</span>{% endif %}
+        <b>{{ c.title }}{% unless c.cta %} →{% endunless %}</b>
+        {%- if c.text %}<span class="card-d">{{ c.text }}</span>{% endif %}
+        {%- if c.cta %}<small>{{ c.cta }} →</small>{% endif %}
       </a>
       {%- endfor %}
     </div>

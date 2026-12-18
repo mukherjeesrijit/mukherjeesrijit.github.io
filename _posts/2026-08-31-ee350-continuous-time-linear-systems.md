@@ -11,6 +11,8 @@ back_link: /teaching/
 published: true
 ---
 
+{% include ee350-rating.html %}
+
 I am TA-ing EE 350 - Continuous-Time Linear Systems. Here are the materials I've shared with students so far. Note that all the notes are derived from [Professor Schiano's](https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=JLS32) lecture notes and recitation sessions with my added commentaries, which may help the students. None of the core content is mine apart from the fact that I permute them for my own understanding and students' understanding.
 
 * [Circuits, Machine Learning, Physics](https://drive.google.com/file/d/1hv8Ea_SJX3s7SBRA54V53Eg2AvMDVw2h/view?usp=drive_link) (not important for exam)
@@ -36,3 +38,5 @@ I am TA-ing EE 350 - Continuous-Time Linear Systems. Here are the materials I've
 * [Exam 4 Review Cheat Sheet & Distribution](https://drive.google.com/file/d/13v8OHnilK7HJP1354DFJH9pEoJgy5vJM/view?usp=sharing)
 <br />
 <br />
+
+{% include ee350-feedback.html %}
