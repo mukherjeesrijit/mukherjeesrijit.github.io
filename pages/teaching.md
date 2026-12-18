@@ -6,7 +6,7 @@ permalink: /teaching/
 blurb: "srijitmath.com, EE 350 at Penn State, and free courses on LLMs and deep neural networks."
 items:
   - title: srijitmath.com
-    meta: Free · Fall 2026 Cohort
+    meta: Free · Open to all students
     link: https://srijitmath.com/
     cta: Start solving
     link2: https://youtube.com/playlist?list=PLEDe_j6TJHMs
