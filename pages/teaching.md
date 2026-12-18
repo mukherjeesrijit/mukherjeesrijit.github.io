@@ -9,6 +9,8 @@ items:
     meta: Free · Fall 2026 Cohort
     link: https://srijitmath.com/
     cta: Start solving
+    link2: https://youtube.com/playlist?list=PLEDe_j6TJHMs
+    cta2: Watch tutorials
     image:
       src: /assets/img/srijitmath.png
       alt: srijitmath.com

@@ -12,6 +12,17 @@ layout: default
     {%- for item in page.items %}
     {%- assign ext = false %}{% if item.link contains '://' %}{% assign ext = true %}{% endif %}
     <li>
+      {%- if item.cta2 %}
+      <div class="item">
+        {%- if item.image %}<a href="{{ item.link | relative_url }}"{% if ext %} target="_blank" rel="noopener"{% endif %}><img src="{{ item.image.src | relative_url }}" alt="{{ item.image.alt }}" loading="lazy"></a>{% endif %}
+        <div class="item-text">
+          {%- if item.meta %}<span class="item-meta">{{ item.meta }}</span>{% endif %}
+          <h2><a href="{{ item.link | relative_url }}"{% if ext %} target="_blank" rel="noopener"{% endif %}>{{ item.title }}</a></h2>
+          <p>{{ item.description }}</p>
+          <small class="item-links"><a href="{{ item.link | relative_url }}"{% if ext %} target="_blank" rel="noopener"{% endif %}>{{ item.cta | default: "Open" }} {% if ext %}↗{% else %}→{% endif %}</a><a href="{{ item.link2 }}" target="_blank" rel="noopener">{{ item.cta2 }} ↗</a></small>
+        </div>
+      </div>
+      {%- else %}
       <a class="item" href="{{ item.link | relative_url }}"{% if ext %} target="_blank" rel="noopener"{% endif %}>
         {%- if item.image %}<img src="{{ item.image.src | relative_url }}" alt="{{ item.image.alt }}" loading="lazy">{% endif %}
         <div class="item-text">
@@ -21,6 +32,7 @@ layout: default
           <small>{{ item.cta | default: "Open" }} {% if ext %}↗{% else %}→{% endif %}</small>
         </div>
       </a>
+      {%- endif %}
     </li>
     {%- endfor %}
   </ul>
