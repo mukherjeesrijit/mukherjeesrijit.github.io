@@ -79,7 +79,7 @@ def card(i, num, col):
     dd.ellipse([pad, 14, pad + 56, 70], fill="#9a9ca3")
     dd.rounded_rectangle([pad + 76, 18, pad + 330, 38], 8, fill="#6b6e76")
     dd.rounded_rectangle([pad + 76, 48, pad + 470, 64], 8, fill="#b4b6bc")
-    hd = hd.filter(ImageFilter.GaussianBlur(7)); im.paste(hd, (0, pad - 6))
+    hd = hd.filter(ImageFilter.GaussianBlur(7)); im.paste(hd.crop((6, 0, W - 6, 100)), (6, pad - 6))
     d = ImageDraw.Draw(im)
     chip = f"Welcoming & inclusive  {r[Q2]}/5"; cw = d.textlength(chip, font=fs) + 36
     d.rounded_rectangle([W - pad - cw, pad + 8, W - pad, pad + 54], 23, fill="#fff1e8")
