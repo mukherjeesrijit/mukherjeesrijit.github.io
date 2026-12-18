@@ -54,7 +54,7 @@ for name, rx in CATS:
     c = sum(1 for r in data if re.search(rx, r[MOST], re.I))
     cat_rows.append((name, c))
 cat_rows.sort(key=lambda x: -x[1])
-cats_html = ['<figure class="fb-chart"><figcaption>What students said helped most (a response can mention several)</figcaption>']
+cats_html = ['<figure class="fb-chart cats"><figcaption>What students said helped most (a response can mention several)</figcaption>']
 for name, c in cat_rows:
     pct = 100 * c / n
     cats_html.append(f'<div class="fb-row wide"><span class="fb-l">{name}</span><span class="fb-track"><i style="width:{pct:.1f}%"></i></span><span class="fb-c">{pct:.0f}%</span></div>')
@@ -113,14 +113,15 @@ html = f"""<section id="feedback" class="fb">
 .fb-tile span{{display:block;margin-top:6px;font-size:15px;color:var(--muted);line-height:1.35}}
 .fb-note{{font-size:15px;color:var(--muted);margin:0 0 1.2em}}
 .fb-charts{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin:18px 0 8px}}
-.fb-chart{{margin:0}} .fb-chart figcaption{{font-size:15px;font-weight:600;margin-bottom:10px;line-height:1.35}}
+.fb figure{{margin:0;text-align:left}} .fb-chart.cats{{grid-column:1/-1}}
+.fb-chart figcaption{{font-size:15px;font-weight:600;margin-bottom:10px;line-height:1.35;text-align:left}}
 .fb-row{{display:flex;align-items:center;gap:10px;margin:5px 0;font-size:15px}}
-.fb-s,.fb-c{{width:22px;color:var(--muted);font-variant-numeric:tabular-nums}} .fb-c{{text-align:right;width:34px}}
-.fb-l{{width:46%;line-height:1.25}} .fb-row.wide .fb-track{{flex:1}}
+.fb-s,.fb-c{{width:22px;color:var(--muted);font-variant-numeric:tabular-nums}} .fb-c{{text-align:right;width:44px;white-space:nowrap}}
+.fb-l{{width:42%;line-height:1.25}} .fb-row.wide .fb-track{{flex:1}}
 .fb-track{{flex:1;height:14px;background:var(--soft);border-radius:7px;overflow:hidden}}
 .fb-track i{{display:block;height:100%;background:var(--accent);border-radius:7px}}
-.fb-cards{{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:18px 0}}
-.fb-card{{margin:0}} .fb-card img{{width:100%;height:auto;display:block;border-radius:14px}}
+.fb-cards{{display:grid;grid-template-columns:1fr;gap:16px;margin:18px 0}}
+.fb-card img{{width:100%;height:auto;display:block;border-radius:14px;margin:0}}
 .fb h3{{margin-top:1.8em}} .fb ul{{margin-top:.4em}}
 </style>
 <h2>What students said</h2>
